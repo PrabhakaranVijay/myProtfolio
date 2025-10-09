@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # myPortfolio
 
 This is a [Next.js](https://nextjs.org/) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
@@ -53,6 +52,4 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/deploym
 git add README.md
 git rebase --continue
 ```
-=======
-# myPortfolio
->>>>>>> 2366475ab59a0671f5b2369058d8507e63864db5
+
