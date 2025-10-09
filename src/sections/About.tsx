@@ -166,7 +166,7 @@ export const AboutSection = () => {
           description="I am a passionate developer with a keen eye for design and a love for creating beautiful, functional websites."
         />
 
-        <div className="mt-20 flex flex-col gap-8 lg:grid lg:grid-cols-3 lg:grid-rows-4 lg:gap-8">
+        <div className="mt-20 flex flex-col gap-8 lg:grid lg:grid-cols-3 lg:grid-rows-2 lg:gap-8">
           <Card className="h-[320px] lg:h-[320px] lg:w-[300px] flex items-center justify-center">
             {/* <CardHeader title="Hello, 👋"></CardHeader> */}
             <div className="w-full mx-auto">
@@ -177,25 +177,27 @@ export const AboutSection = () => {
           <Card className="md:h-[320px] lg:col-span-2">
             <CardHeader
               title="About Me"
-              description=<>
-                Hi, I’m Prabhakaran Vijay — a final-year CSE student at Alliance
-                University with a deep passion for AI, web development, and
-                automation.
-                <br />
-                <br />
-                I enjoy combining diverse technologies — from React and Node.js
-                to TensorFlow and Kubernetes — to build meaningful solutions.
-                When I’m not coding, you’ll find me lost in books, spending time
-                with my cats, riding bikes and cars, or heading off on a trek or
-                hike. I’m also multilingual, speaking English, Tamil, Telugu,
-                and Hindi, and a big fan of anime.
-                <br />
-                <br />
-                As a team leader and lifelong learner, I’m driven by curiosity
-                and the desire to create impactful technology. If you’re
-                interested in collaborating, hiring, or just chatting about
-                tech, I’d love to hear from you! 😊
-              </>
+              description={
+                <>
+                  Hi, I’m Prabhakaran Vijay, a final-year CSE student at
+                  Alliance University with a deep passion for AI, web
+                  development, and automation.
+                  <br />
+                  <br />
+                  I enjoy combining diverse technologies from React and Node.js
+                  to TensorFlow and Kubernetes, to build meaningful solutions.
+                  When I’m not coding, you’ll find me lost in books, spending
+                  time with my cats, riding bikes and cars, or heading off on a
+                  trek or hike. I’m also multilingual, speaking English, Tamil,
+                  Telugu, and Hindi, and a big fan of anime.
+                  <br />
+                  <br />
+                  As a team leader and lifelong learner, I’m driven by curiosity
+                  and the desire to create impactful technology. If you’re
+                  interested in collaborating, hiring, or just chatting about
+                  tech, I’d love to hear from you! 😊
+                </>
+              }
             ></CardHeader>
           </Card>
 
@@ -224,7 +226,7 @@ export const AboutSection = () => {
             />
           </Card>
 
-          <Card className=" h-[670px] lg:col-span-3 lg:row-start-3 lg:row-span-2">
+          {/* <Card className=" h-[670px] lg:col-span-3 lg:row-start-3 lg:row-span-2">
             <CardHeader
               title="Open to Global Collaboration"
               description="I'm based in India, Bangalore and open to remote work worldwide."
@@ -237,11 +239,12 @@ export const AboutSection = () => {
                   loop
                   muted
                   playsInline
+                  preload="auto"
                   className=" w-[550px] h-[500px] object-cover flex items-center justify-center"
                 />
               </div>
             </div>
-          </Card>
+          </Card> */}
         </div>
       </div>
     </div>

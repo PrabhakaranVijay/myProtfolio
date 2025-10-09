@@ -2,50 +2,100 @@ const FooterLinks = [
   {
     title: "LinkedIn",
     url: "https://www.linkedin.com/in/prabhakaran-vijay/",
-    icon: "https://cdn-icons-png.flaticon.com/512/174/174857.png",
   },
   {
     title: "GitHub",
     url: "https://github.com/PrabhakaranVijay",
-    icon: "https://cdn-icons-png.flaticon.com/512/733/733609.png",
-  },
-  {
-    title: "Medium",
-    url: "https://medium.com/@prabhakaran.vijay.17",
-    icon: "https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/medium.svg",
   },
   {
     title: "LeetCode",
     url: "https://leetcode.com/u/PrabhaVijay/",
-    icon: "https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/leetcode.svg",
+  },
+  {
+    title: "GeeksforGeeks",
+    url: "https://www.geeksforgeeks.org/",
+  },
+  {
+    title: "Medium",
+    url: "https://medium.com/@prabhakaran.vijay.17",
   },
 ];
 
 export const Footer = () => {
   return (
-    <footer className="relative z-0 overflow-x-clip">
-      <div className="absolute h-[500] -z-10 inset-0 bg-gradient-to-b from-gray-900 to-gray-800 "></div>
-      <div className="container text-sm mx-auto p-4 flex sm:flex-col gap-4 justify-between items-center text-white border-t border-white/15 ">
-        <div className="flex flex-col items-center">
-          <p className="text-sm mb-3">Follow me on:</p>
-          <ul className="flex gap-4">
-            {FooterLinks.map((link) => (
-              <li key={link.title}>
-                <a href={link.url} target="_blank" rel="noopener noreferrer">
-                  <img src={link.icon} alt={link.title} className="w-6 h-6" />
-                </a>
-              </li>
-            ))}
-          </ul>
-        </div>
-        <div className=" mt-3 text-xs w-full flex flex-col justify-between items-center md:text-sm lg:flex-row gap-4 ">
-          <div className="flex flex-col items-center">
-            <p className="text-white/30"> Prabhakaran Vijay</p>
-            <p className="text-white/30">&copy; 2025. All rights reserved.</p>
+    <footer className="relative z-0 overflow-x-clip bg-gradient-to-b from-gray-900 to-gray-800 text-white border-t border-white/10">
+      <div className="container mx-auto px-6 py-12">
+        {/* Top Section */}
+        <div className="flex flex-col md:flex-row justify-between gap-12 md:gap-20">
+          {/* Brand Info */}
+          <div className="md:w-1/3">
+            <h3 className="text-xl font-bold">Prabhakaran Vijay</h3>
+            <p className="text-gray-400 mt-2">
+              Full-Stack Developer & ML Enthusiast
+            </p>
           </div>
-          <div className="flex flex-col items-center">
-            <p className="text-white/30">Version: v1.0.0</p>
-            <p className="text-white/30">Last updated: July 05, 2025</p>
+
+          {/* Quick Links + Connect */}
+          <div className="flex flex-col md:flex-row gap-12">
+            {/* Quick Links */}
+            <div>
+              <h4 className="font-semibold mb-3">Quick Links</h4>
+              <ul className="space-y-2 text-gray-400">
+                <li>
+                  <a href="#about" className="hover:text-sky-400">
+                    About
+                  </a>
+                </li>
+                <li>
+                  <a href="#projects" className="hover:text-sky-400">
+                    Projects
+                  </a>
+                </li>
+                <li>
+                  <a href="#certifications" className="hover:text-sky-400">
+                    Certifications
+                  </a>
+                </li>
+                <li>
+                  <a href="#blogs" className="hover:text-sky-400">
+                    Blog
+                  </a>
+                </li>
+                <li>
+                  <a href="#contact" className="hover:text-sky-400">
+                    Contact
+                  </a>
+                </li>
+              </ul>
+            </div>
+
+            {/* Connect Links */}
+            <div>
+              <h4 className="font-semibold mb-3">Connect</h4>
+              <ul className="space-y-2 text-gray-400">
+                {FooterLinks.map((link) => (
+                  <li key={link.title}>
+                    <a
+                      href={link.url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="hover:text-sky-400"
+                    >
+                      {link.title}
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        {/* Bottom Section */}
+        <div className="mt-12 border-t border-white/10 pt-6 flex flex-col md:flex-row justify-between items-center text-gray-400 text-sm">
+          <p>&copy; 2025 Prabhakaran Vijay. All rights reserved.</p>
+          <div className="flex flex-col md:flex-row gap-2 md:gap-6 mt-3 md:mt-0">
+            <span>Version: v1.1.0</span>
+            <span>Last updated: August 20, 2025</span>
           </div>
         </div>
       </div>
