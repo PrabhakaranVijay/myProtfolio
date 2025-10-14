@@ -28,10 +28,18 @@ const certifications = [
     title: "Oracle Cloud Infrastructure - Generative AI",
     issuer: "Oracle",
     year: 2025,
-    credentialId: "ORACLE-DEV-2025-004",
+    credentialId: "102907682OCI25GAIOCP",
     image: oracleProfessional,
-    skills: ["Oracle Cloud Infrastructure", "Generative AI", "LLMs", "RAG"],
-    verify: "#",
+    skills: [
+      "Oracle Cloud Infrastructure",
+      "Generative AI",
+      "LLMs",
+      "RAG",
+      "Fine-tuning",
+      "Generative AI Agents",
+    ],
+    verify:
+      "https://catalog-education.oracle.com/pls/certview/sharebadge?id=2A755F774FD0D99130CCF987AD02AF438C954F75F8E31EC7260CD41E3C822157",
   },
   {
     title: "The Complete Full-Stack Web Development Bootcamp",

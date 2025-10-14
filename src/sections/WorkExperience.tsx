@@ -1,15 +1,14 @@
-"use client";
-
+import { Card } from "@/components/Card"; // import your Card with grain effect
 import Image from "next/image";
 import { SectionHeader } from "@/components/SectionHeader";
 
-import wiproLogo from "@/assets/icons/python.svg";
+import wiproLogo from "@/assets/badges/wipro.png";
 
 const experiences = [
   {
     role: "AI/ML Intern",
     company: "Wipro Technologies Ltd",
-    duration: "Sep 2025 – Present • 3 mos",
+    duration: "Sep 2025 – Nov 2025 • 3 mos",
     location: "Bangalore, India",
     logo: wiproLogo,
     description:
@@ -47,38 +46,56 @@ export const WorkExperienceSection = () => {
                 {/* Dot */}
                 <div className="absolute left-7 lg:left-1/2 lg:-translate-x-1/2 bg-sky-400 rounded-full w-4 h-4 mt-2 z-10 border-4 border-gray-900" />
 
-                {/* Content Card */}
-                <div
-                  className={`bg-gray-900/60 backdrop-blur-md border border-gray-700 p-6 rounded-2xl shadow-md w-full lg:w-[46%] ${
+                {/* Card with grain effect */}
+                <Card
+                  className={`backdrop-blur-md border border-gray-700 transform transition-all duration-300 hover:scale-[1.03] hover:shadow-2xl hover:shadow-sky-500/20 w-full lg:w-[46%] ${
                     index % 2 === 0
                       ? "lg:ml-[calc(50%+2rem)]"
                       : "lg:mr-[calc(50%+2rem)]"
                   }`}
                 >
-                  <div className="flex items-center gap-4">
+                  {/* Top section: Logo + Role */}
+                  <div className="flex items-start gap-4">
                     <Image
                       src={exp.logo}
                       alt={exp.company}
-                      width={48}
-                      height={48}
-                      className="rounded-md object-contain h-12 w-12"
+                      width={64}
+                      height={64}
+                      className="rounded-md object-contain h-16 w-16 bg-white"
                     />
                     <div>
-                      <h3 className="text-lg font-bold text-white">
+                      <h3 className="text-lg font-bold text-white flex items-center gap-1">
                         {exp.role}
+                        {/* Verified icon */}
+                        <svg
+                          xmlns="http://www.w3.org/2000/svg"
+                          className="h-4 w-4 text-blue-500"
+                          viewBox="0 0 20 20"
+                          fill="currentColor"
+                        >
+                          <path
+                            fillRule="evenodd"
+                            d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.707a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"
+                            clipRule="evenodd"
+                          />
+                        </svg>
                       </h3>
                       <p className="text-sm text-gray-400">{exp.company}</p>
                     </div>
                   </div>
 
-                  <p className="mt-2 text-xs text-gray-500">
-                    {exp.duration} • {exp.location}
-                  </p>
+                  {/* Duration + Location */}
+                  <div className="flex justify-between text-sm text-gray-400 mt-4">
+                    <p>{exp.duration}</p>
+                    <p>{exp.location}</p>
+                  </div>
 
+                  {/* Description */}
                   <p className="mt-4 text-sm text-gray-300 leading-relaxed">
                     {exp.description}
                   </p>
 
+                  {/* Responsibilities */}
                   {exp.responsibilities && (
                     <ul className="list-disc list-inside text-gray-400 text-sm mt-3 space-y-1">
                       {exp.responsibilities.map((r) => (
@@ -86,7 +103,7 @@ export const WorkExperienceSection = () => {
                       ))}
                     </ul>
                   )}
-                </div>
+                </Card>
               </div>
             ))}
           </div>
