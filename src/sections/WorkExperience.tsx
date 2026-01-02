@@ -18,6 +18,15 @@ const experiences = [
       "Integrated MLflow for model tracking, enhancing experiment reproducibility and collaboration",
     ],
   },
+  // Aug 2025 – Present
+  // Implemented a complete end-to-end MLOps pipeline using MLflow for Wipat, an internal LLM-powered application used by automotive companies to upload and analyze project data such as test cases, requirements, workflow documents, and more.
+  // Built experiment tracking, parameter/metric logging, model versioning, and artifact storage pipelines for both Azure OpenAI GPT models and Amazon Bedrock models.
+  // Designed automated logging systems to monitor LLM responses, context retrieval accuracy, prompt behavior, and system performance metrics.
+  // Containerized the MLflow system using Docker and deployed it with a public MLflow UI, enabling the team to monitor model performance and pipeline stability in real time.
+  // Implemented robust retrieved-context pipelines using MLflow Artifacts + AWS S3, ensuring complete traceability of prompts, retrieved documents, and generated outputs.
+  // Helped the engineering team improve LLM accuracy, latency, and reliability, contributing to more consistent workflow detection and prompt evaluation for automotive use cases.
+  // Tech: Python, MLflow, Docker, Azure OpenAI, Amazon Bedrock, AWS S3
+  // Skills: MLOps, LLM Monitoring, Experiment Tracking, Prompt Engineering, Artifact Management
 ];
 
 export const WorkExperienceSection = () => {

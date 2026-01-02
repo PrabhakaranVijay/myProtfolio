@@ -41,22 +41,24 @@ const certifications = [
     verify:
       "https://catalog-education.oracle.com/pls/certview/sharebadge?id=2A755F774FD0D99130CCF987AD02AF438C954F75F8E31EC7260CD41E3C822157",
   },
+
   {
     title: "The Complete Full-Stack Web Development Bootcamp",
     issuer: "Udemy | Dr. Angela Yu",
     year: 2024,
-    credentialId: "MS-AI-900-2024-002",
+    credentialId: "UC-8459fe77-a622-47d2-b2d5-119dc1e1542f",
     image: udemyLogo,
     skills: [
-      "Full-Stack",
+      "Full-Stack Development",
       "Web Development",
-      "Node",
+      "Node.js",
       "React",
       "PostgreSQL",
       "Web3",
       "DApps",
     ],
-    verify: "#",
+    verify:
+      "https://www.udemy.com/certificate/UC-8459fe77-a622-47d2-b2d5-119dc1e1542f/",
   },
   {
     title: "Deep Learning Specialization",
@@ -76,6 +78,22 @@ const certifications = [
     ],
     verify: "#",
   },
+  // {
+  //   title: "Oracle Cloud Infrastructure 2025 DevOps Professional",
+  //   issuer: "Oracle",
+  //   year: 2025,
+  //   credentialId: "OCI-2025-001",
+  //   image: oracleProfessional,
+  //   skills: [
+  //     "Oracle Cloud Infrastructure",
+  //     "DevOps",
+  //     "CI/CD",
+  //     "Containerization",
+  //     "Kubernetes",
+  //     "Microservices",
+  //   ],
+  //   verify: "#",
+  // },
 ];
 
 export const CertificationsSection = () => {

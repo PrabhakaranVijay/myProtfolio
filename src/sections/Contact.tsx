@@ -82,7 +82,7 @@ export const ContactSection = () => {
 
               <div className="flex items-center gap-3">
                 <PhoneIcon className="w-6 h-6 text-gray-300 hover:text-sky-400" />
-                <span className="text-gray-300">+91 9363498940</span>
+                <span className="text-gray-300">+91 93634 98940</span>
               </div>
               <div className="flex items-center gap-3">
                 <LocationIcon className="w-6 h-6 text-gray-300 hover:text-sky-400" />
