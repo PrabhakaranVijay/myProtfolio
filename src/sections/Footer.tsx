@@ -101,8 +101,8 @@ export const Footer = () => {
         <div className="mt-12 border-t border-white/10 pt-6 flex flex-col md:flex-row justify-between items-center text-gray-400 text-sm">
           <p>&copy; 2026 Prabhakaran Vijay. All rights reserved.</p>
           <div className="flex flex-col md:flex-row gap-2 md:gap-6 mt-3 md:mt-0">
-            <span>Version: v1.2.4</span>
-            <span>Last updated: January 2, 2026</span>
+            <span>Version: v1.2.5</span>
+            <span>Last updated: December 23, 2027</span>
           </div>
         </div>
       </div>

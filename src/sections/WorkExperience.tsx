@@ -18,6 +18,22 @@ const experiences = [
       "Integrated MLflow for model tracking, enhancing experiment reproducibility and collaboration",
     ],
   },
+  {
+    role: "Full Stack Developer",
+    company: "MH Cognition",
+    duration: "Sep 2026 – Present • 3 mos",
+    location: "Chennai, India",
+    // logo: reactLogo,
+    description:
+      "Built and maintained 4Aviators, an enterprise aviation training and institution management ERP platform, using React 19, TypeScript, Vite, and Tailwind CSS.",
+    responsibilities: [
+      "Core Platform Development: Built and maintained 4Aviators, an enterprise aviation training and institution management ERP platform, using React 19, TypeScript, Vite, and Tailwind CSS.",
+      "Feature Architecture: Designed and implemented end-to-end modules including Institution Announcements (with dynamic target-audience filtering and role-based badges), Reports, and Recycle Bin data-recovery flows.",
+      "State & Data Management: Managed server state and caching with TanStack Query, global client state with Zustand, and type-safe form validation using React Hook Form and Zod.",
+      "UI & Data Visualization: Developed responsive, accessible interfaces combining Material UI (MUI), Radix UI / shadcn, and Recharts for operational dashboards, scheduling, and document/PDF/Excel workflows.",
+      "Backend & IAM Collaboration: Integrated with backend services and role-based access control (IAM/permissions), supporting domain workflows such as flight mass & balance authorization, ground phases, and hostel/institution management.",
+    ],
+  }
   // Aug 2025 – Present
   // Implemented a complete end-to-end MLOps pipeline using MLflow for Wipat, an internal LLM-powered application used by automotive companies to upload and analyze project data such as test cases, requirements, workflow documents, and more.
   // Built experiment tracking, parameter/metric logging, model versioning, and artifact storage pipelines for both Azure OpenAI GPT models and Amazon Bedrock models.
